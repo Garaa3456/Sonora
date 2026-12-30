@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Translucent dark obsidian Liquid Glass base -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="26dp" />
+            <gradient
+                android:angle="315"
+                android:startColor="#D61C1530"
+                android:centerColor="#DE11121E"
+                android:endColor="#E60B0D18"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Vibrant album-art style purple/magenta/blue preview ambient glow -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="26dp" />
+            <gradient
+                android:type="radial"
+                android:gradientRadius="260dp"
+                android:centerX="0.18"
+                android:centerY="0.20"
+                android:startColor="#4AA838FF"
+                android:centerColor="#28E9367C"
+                android:endColor="#00000000" />
+        </shape>
+    </item>
+
+    <!-- Secondary deep sapphire bottom-right bloom -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="26dp" />
+            <gradient
+                android:type="radial"
+                android:gradientRadius="220dp"
+                android:centerX="0.86"
+                android:centerY="0.82"
+                android:startColor="#382C6BFF"
+                android:endColor="#00000000" />
+        </shape>
+    </item>
+
+    <!-- Crisp 1px top/left specular Liquid Glass border highlight rgba(255,255,255,0.22) -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="26dp" />
+            <solid android:color="@android:color/transparent" />
+            <stroke
+                android:width="1dp"
+                android:color="#38FFFFFF" />
+        </shape>
+    </item>
+</layer-list>

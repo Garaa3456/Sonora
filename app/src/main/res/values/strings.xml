@@ -1,0 +1,135 @@
+<resources>
+    <string name="app_name">Sonora</string>
+    <string name="tab_home">Listen Now</string>
+    <string name="tab_library">Library</string>
+    <string name="tab_search">Search</string>
+
+    <string name="home_greeting">Listen Now</string>
+    <string name="home_featured_label">FEATURED SESSION</string>
+    <string name="home_quick_picks">Top Picks for You</string>
+    <string name="home_recently_played">Recently Played</string>
+    <string name="home_spatial_banner_title">Studio Master Audio</string>
+    <string name="home_spatial_banner_subtitle">Tap any track or import local MP3, M4A &amp; WAV files</string>
+
+    <string name="library_title">Library</string>
+    <string name="library_import_audio">Import Audio</string>
+    <string name="library_filter_all">All Songs</string>
+    <string name="library_filter_favorites">Favorites</string>
+    <string name="library_filter_local">Imported</string>
+    <string name="library_empty_favorites">No favorite tracks yet</string>
+    <string name="library_empty_favorites_hint">Tap the star icon on any song to keep it here.</string>
+    <string name="library_empty_local">No imported audio files yet</string>
+    <string name="library_empty_local_hint">Tap Import Audio to pick MP3, M4A, or WAV tracks from your device.</string>
+    <string name="library_play_all">Play</string>
+    <string name="library_shuffle_all">Shuffle</string>
+
+    <string name="search_title">Search</string>
+    <string name="search_placeholder">Artists, Songs, Lyrics &amp; More</string>
+    <string name="search_clear">Clear search</string>
+    <string name="search_browse_categories">Browse Moods</string>
+    <string name="search_no_results">No matching songs found</string>
+    <string name="search_no_results_hint">Try a different title, artist, or lyric phrase.</string>
+
+    <string name="player_play">Play</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_previous">Previous track</string>
+    <string name="player_next">Next track</string>
+    <string name="player_favorite">Toggle favorite</string>
+    <string name="player_more_options">More options</string>
+    <string name="player_collapse">Collapse Now Playing</string>
+    <string name="player_expand">Expand Now Playing</string>
+    <string name="player_lyrics_toggle">Toggle synced lyrics</string>
+    <string name="player_queue_toggle">Toggle Up Next queue</string>
+    <string name="player_volume_mute">Minimum volume</string>
+    <string name="player_volume_max">Maximum volume</string>
+    <string name="player_shuffle">Toggle shuffle</string>
+    <string name="player_repeat">Cycle repeat mode</string>
+    <string name="player_lossless_badge">Lossless</string>
+    <string name="player_demo_badge">Studio Sample</string>
+    <string name="player_local_badge">Local Audio</string>
+
+    <string name="lyrics_unavailable_title">No Synced Lyrics</string>
+    <string name="lyrics_unavailable_subtitle">Synced lyrics are included for built-in studio tracks. Enjoy the instrumental atmosphere.</string>
+
+    <string name="queue_playing_next">Playing Next</string>
+    <string name="queue_now_playing">Now Playing</string>
+    <string name="queue_empty">Queue is empty</string>
+    <string name="queue_empty_hint">Add tracks from your library to keep the music flowing.</string>
+    <string name="queue_add_next">Play Next</string>
+    <string name="queue_add_last">Play Last</string>
+    <string name="queue_remove">Remove from Queue</string>
+    <string name="queue_move_up">Move up</string>
+    <string name="queue_move_down">Move down</string>
+    <string name="queue_repeat_off">Repeat Off</string>
+    <string name="queue_repeat_all">Repeat All</string>
+    <string name="queue_repeat_one">Repeat One</string>
+    <string name="queue_shuffle_on">Shuffle On</string>
+    <string name="queue_shuffle_off">Shuffle Off</string>
+
+    <string name="menu_view_lyrics">View Lyrics</string>
+    <string name="menu_view_queue">View Up Next</string>
+    <string name="menu_play_next">Play Next</string>
+    <string name="menu_add_queue">Add to Queue</string>
+    <string name="menu_import_audio">Import Local Audio</string>
+    <string name="menu_remove_library">Remove from Library</string>
+    <string name="menu_track_details">Track Details</string>
+
+    <string name="cd_album_art">Album artwork for %1$s</string>
+
+    <string name="playback_channel_name">Music Playback</string>
+    <string name="web_audio_channel_name">Browser Background Audio</string>
+    <string name="notification_permission_title">Lock Screen &amp; Media Controls</string>
+    <string name="notification_permission_body">Allow notifications to control playback and see album art on your lock screen.</string>
+    <string name="notification_permission_allow">Allow</string>
+    <string name="notification_permission_dismiss">Not Now</string>
+
+    <string name="tab_browser">Browser</string>
+    <string name="browser_title">Web Player</string>
+    <string name="browser_subtitle">Browse any music or video site with seamless background playback</string>
+    <string name="browser_address_placeholder">Search or enter website URL</string>
+    <string name="browser_back">Back</string>
+    <string name="browser_forward">Forward</string>
+    <string name="browser_reload">Reload</string>
+    <string name="browser_stop_loading">Stop loading</string>
+    <string name="browser_home">Bookmarks Home</string>
+    <string name="browser_desktop_site">Toggle Desktop Site</string>
+    <string name="browser_bookmarks_heading">Quick Access</string>
+    <string name="browser_play_native">Play in Native Player</string>
+    <string name="browser_media_detected">Direct Media Stream Detected</string>
+    <string name="browser_web_audio_active">Web Audio Playing</string>
+    <string name="browser_return">Open Browser</string>
+    <string name="browser_pause_web">Pause web audio</string>
+    <string name="browser_background_hint">Web audio stays active when switching tabs or locking your screen</string>
+
+    <string name="creator_credit">By Dara</string>
+    <string name="app_version_credit">v1.0 • By Dara</string>
+    <string name="menu_about_section">About</string>
+    <string name="settings_modal_title">Audio &amp; Settings</string>
+    <string name="mini_player_close">Close mini player</string>
+    <string name="library_empty_all">No songs in your library</string>
+    <string name="library_empty_all_hint">Import local MP3, M4A, WAV, or FLAC files, or scan your device storage to build your library.</string>
+    <string name="library_refresh">Refresh Library</string>
+    <string name="library_remove_defaults">Remove Default Songs</string>
+    <string name="library_restore_defaults">Restore Default Songs</string>
+
+    <string name="widget_sonora_label">Sonora Player</string>
+    <string name="widget_sonora_description">Control Sonora playback with dark Liquid Glass artwork and quick controls.</string>
+    <string name="widget_status_sonora">SONORA</string>
+    <string name="widget_status_playing">PLAYING</string>
+    <string name="widget_status_paused">PAUSED</string>
+    <string name="widget_default_title">Midnight Glass</string>
+    <string name="widget_default_artist">Aurelia Vance</string>
+    <string name="widget_empty_title">Sonora</string>
+    <string name="widget_empty_artist">Tap to play your music</string>
+    <string name="widget_album_art_cd">Current song album artwork. Tap to open Now Playing.</string>
+
+    <string name="pip_minimize_player">Minimize to floating overlay</string>
+    <string name="pip_minimize_web">Minimize web video to floating overlay</string>
+    <string name="pip_enter_system">Enter system Picture-in-Picture</string>
+    <string name="pip_expand">Restore full player</string>
+    <string name="pip_close">Stop playback and close overlay</string>
+    <string name="pip_web_minimized_title">Playing in Floating Overlay</string>
+    <string name="pip_web_minimized_subtitle">Drag the floating player anywhere on screen or tap below to restore full view.</string>
+    <string name="pip_web_restore_button">Restore Full View</string>
+    <string name="pip_live_web_label">Web Video</string>
+</resources>

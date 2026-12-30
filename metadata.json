@@ -1,0 +1,6 @@
+{
+  "name": "Sonora",
+  "description": "An iOS-inspired dark glassmorphic Android music player with synced lyrics, Media3 playback, local audio import, and dynamic album art gradients.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
